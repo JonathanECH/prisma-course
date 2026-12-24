@@ -1,0 +1,51 @@
+{
+  "name": "prisma-course",
+  "version": "1.0.0",
+  "description": "This is a course for learning Prisma ORM",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx index.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy",
+    "prisma:reset": "prisma migrate reset",
+    "prisma:status": "prisma migrate status",
+    "prisma:push": "prisma db push",
+    "prisma:pull": "prisma db pull",
+    "prisma:seed": "prisma db seed",
+    "prisma:studio": "prisma studio",
+    "prisma:validate": "prisma validate",
+    "prisma:format": "prisma format"
+  },
+  "scriptsDocs": {
+    "prisma:generate": "Genera el Prisma Client tipado a partir de schema.prisma",
+    "prisma:migrate": "Crea y aplica migraciones en desarrollo",
+    "prisma:deploy": "Aplica migraciones pendientes en produccion o CI",
+    "prisma:reset": "Reinicia la BD, reaplica migraciones y ejecuta el seed",
+    "prisma:status": "Muestra el estado actual de las migraciones",
+    "prisma:push": "Sincroniza schema.prisma con la BD sin crear migraciones",
+    "prisma:pull": "Introspecciona una BD existente y actualiza schema.prisma",
+    "prisma:seed": "Ejecuta el script de seed configurado en prisma.config.ts",
+    "prisma:studio": "Abre la interfaz visual Prisma Studio en el navegador",
+    "prisma:validate": "Valida la sintaxis y reglas de schema.prisma",
+    "prisma:format": "Formatea automaticamente schema.prisma"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.12",
+    "prisma": "^7.10.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10"
+  }
+}
