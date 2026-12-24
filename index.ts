@@ -12,12 +12,22 @@ async function main() {
   //* Crear un usuario
   // const user = await prisma.user.create({
   //   data: {
-  //     email: "estefani@example.com",
-  //     name: "Estefani",
-  //     lastname: "Gonzalez",
+  //     email: "julio@example.com",
+  //     name: "Julio",
+  //     lastname: "Pérez",
   //   },
   // });
   // console.log("Usuario creado:", user);
+
+  //* Crear un post
+  // const postUser = await prisma.post.create({
+  //   data: {
+  //     title: "Mi primer post",
+  //     content: "Este es el contenido de mi primer post",
+  //     authorId: 2,
+  //   },
+  // });
+  // console.log("Post creado:", postUser);
 
   //* Consultar todos los usuarios
   // const users = await prisma.user.findMany();
