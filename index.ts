@@ -29,6 +29,22 @@ async function main() {
   // });
   // console.log("Post creado:", postUser);
 
+  //* Crear un usuario con un post
+  // const userWithPost = await prisma.user.create({
+  //   data:{
+  //     email: "Manolo@example.com",
+  //     name: "Manolo",
+  //     lastname: "Lopéz",
+  //     posts: {
+  //       create: {
+  //         title: "Clase de Prisma",
+  //         content: "Esta es la clase de Prisma",
+  //       }
+  //     }
+  //   }
+  // })
+  // console.log("Usuario con post creado:", userWithPost);
+
   //* Consultar todos los usuarios
   // const users = await prisma.user.findMany();
   // console.log("Todos los usuarios:", users);
